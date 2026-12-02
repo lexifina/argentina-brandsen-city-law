@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/brandsen/acts",
+ "path": "argentina/buenos-aires/brandsen/acts",
+ "acts": 212,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Brandsen (SIBOM)",
+ "name": "Brandsen",
+ "code": "AR-B-BRANDSEN",
+ "language": "es",
+ "coverage": "212 acts, 212 dated versions from 2018-01-31 to 2026-10-31; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-01-31",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Brandsen (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
